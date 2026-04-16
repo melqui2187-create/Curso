@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<button onclick="menu()">Menu</button>
+
+    <script>
+
+let itens = [];
+
+function menu() {
+  let opcao = prompt(
+    "1 - Adicionar item\n2 - Listar itens\n3 - Sair"
+  );
+
+  switch (opcao) {
+    case "1":
+      let item = prompt("Digite o item:");
+      itens.push(item);
+      console.log("Item adicionado!");
+      menu(); // volta pro menu
+      break;
+
+    case "2":
+      console.log("Lista de itens:");
+      for (let i = 0; i < itens.length; i++) {
+        console.log(itens[i]);
+      }
+      menu(); // volta pro menu
+      break;
+
+    case "3":
+      console.log("Saindo...");
+      break;
+
+    default:
+      console.log("Opção inválida");
+      menu();
+  }
+}
+
+    </script>
+    
+</body>
+</html>

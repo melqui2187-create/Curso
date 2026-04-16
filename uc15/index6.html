@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<button onclick="cadastrarUsuario()">Cadastrar</button>
+<script>
+function cadastrarUsuario() {
+    let cadastrar = prompt("Cadastrar");
+    if (cadastrar === "sim") {
+        let nome = prompt("Digite seu nome:");
+        let idade = prompt("Digite sua idade:");
+    console.log("Cadastro realizado com sucesso!");
+    console.log("Nome: " + nome);
+    console.log("Idade: " + idade);
+} else {
+    console.log("Cadastro cancelado.");
+}}
+</script>
+
+<button onclick="listaralunos()">Listar Alunos</button>
+
+<script>
+
+function listaralunos() {
+
+    let alunos = ["João", "Maria", "Pedro", "Ana", "Lucas"];
+    console.log("Lista de Alunos:");        
+    for (let i = 0; i < alunos.length; i++) {
+        console.log(alunos[i]);
+    }
+
+
+}
+
+</script>
+
+<button onclick="sair()">Sair</button>
+
+<script>    
+
+function sair() {
+    let sair = prompt("Deseja sair?");
+    if (sair === "sim") {
+        console.log("Saindo do sistema...");
+    } else {
+        console.log("Operação cancelada.");
+    }
+}   
+
+
+</script>
+
+
+
+</body>
+</html>

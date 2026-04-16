@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+<button onclick="menu()">Menu</button>
+
+<script>
+
+let alunos = [];
+
+function menu() {
+  let opcao = prompt(
+    "1 - Cadastrar aluno\n2 - Listar alunos\n3 - Calcular média\n4 - Sair"
+  );
+
+  switch (opcao) {
+    case "1":
+      cadastrarAluno();
+      break;
+
+    case "2":
+      listarAlunos();
+      break;
+
+    case "3":
+      calcularMedia();
+      break;
+
+    case "4":
+      console.log("Saindo...");
+      break;
+
+    default:
+      console.log("Opção inválida");
+      menu();
+  }
+}
+function cadastrarAluno() {
+  let nome = prompt("Digite o nome:");
+  let nota = Number(prompt("Digite a nota:"));
+
+  alunos.push({ nome: nome, nota: nota });
+
+  console.log("Aluno cadastrado!");
+  menu();
+}
+function listarAlunos() {
+  console.log("Lista de alunos:");
+
+  for (let i = 0; i < alunos.length; i++) {
+    console.log(
+      alunos[i].nome + " - Nota: " + alunos[i].nota
+    );
+  }
+
+  menu();
+}
+function calcularMedia() {
+  let soma = 0;
+
+  for (let i = 0; i < alunos.length; i++) {
+    soma += alunos[i].nota;
+  }
+
+  let media = soma / alunos.length;
+
+  console.log("Média da turma:", media);
+
+  menu();
+}
+
+</script>
+
+
+</body>
+</html>

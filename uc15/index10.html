@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<script>
+
+let nota = prompt("Digite a nota do aluno:");
+let nota2 = prompt("Digite a nota do aluno:");
+let nota3 = prompt("Digite a nota do aluno:");
+let media = (parseFloat(nota) + parseFloat(nota2) + parseFloat(nota3)) / 3;
+if (media >= 7) {
+    console.log("Aluno aprovado com média: " + media.toFixed(2));
+} else if (media >= 5) {
+    console.log("Aluno em recuperação com média: " + media.toFixed(2));
+} else {
+    console.log("Aluno reprovado com média: " + media.toFixed(2));
+}
+</script>
+
+</body>
+</html>

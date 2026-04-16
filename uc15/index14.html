@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<script>
+
+let nome = prompt("Digite seu nome:");
+let cargo = prompt("Digite seu cargo:");
+switch (cargo) {
+    case "gerente":
+        console.log(`Olá ${nome}, seu cargo é gerente.`);
+        break;
+    case "analista":
+        console.log(`Olá ${nome}, seu cargo é analista.`);
+        break;
+    case "desenvolvedor":
+        console.log(`Olá ${nome}, seu cargo é desenvolvedor.`);
+        break;
+    default:
+        console.log(`Olá ${nome}, cargo não reconhecido.`);
+}
+
+</script>
+
+</body>
+</html>
